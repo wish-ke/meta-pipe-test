@@ -1,0 +1,12 @@
+date: 2026-12-19T07:54:50.909849Z
+query: ("Dyspepsia"[Mesh] OR "functional dyspepsia"[tiab] OR "non-ulcer dyspepsia"[tiab] OR "nonulcer dyspepsia"[tiab] OR "postprandial distress"[tiab] OR "dysmotility-like"[tiab] OR "dysmotility like"[tiab] OR "early satiation"[tiab] OR "early satiety"[tiab] OR "postprandial fullness"[tiab] OR dyspeps*[tiab]) AND (prokinetic*[tiab] OR "Gastrointestinal Agents"[Mesh] OR acotiamide[tiab] OR "Z-338"[tiab] OR itopride[tiab] OR mosapride[tiab] OR "Domperidone"[Mesh] OR domperidone[tiab] OR "Metoclopramide"[Mesh] OR metoclopramide[tiab] OR cinitapride[tiab] OR prucalopride[tiab] OR levosulpiride[tiab] OR sulpiride[tiab] OR "Buspirone"[Mesh] OR buspirone[tiab] OR tandospirone[tiab] OR "fundic relax*"[tiab] OR "fundus-relax*"[tiab] OR neuromodulat*[tiab] OR "Antidepressive Agents"[Mesh] OR antidepress*[tiab] OR "Antidepressive Agents, Tricyclic"[Mesh] OR tricyclic*[tiab] OR amitriptyline[tiab] OR imipramine[tiab] OR nortriptyline[tiab] OR desipramine[tiab] OR mirtazapine[tiab] OR escitalopram[tiab] OR citalopram[tiab] OR sertraline[tiab] OR paroxetine[tiab] OR fluoxetine[tiab] OR duloxetine[tiab] OR venlafaxine[tiab] OR flupentixol[tiab] OR flupenthixol[tiab] OR melitracen[tiab] OR deanxit[tiab] OR pregabalin[tiab] OR "STW 5"[tiab] OR "STW5"[tiab] OR iberogast[tiab]) AND (randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR randomised[tiab] OR placebo[tiab] OR "drug therapy"[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh])
+count: 1921
+retrieved: 1921
+total_available: 1921
+esearch_count: 1921
+unretrievable_ids: 
+complete: true
+mindate: 
+maxdate: 2026/12/19
+datetype: pdat
+batch_size: 200

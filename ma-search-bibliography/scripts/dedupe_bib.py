@@ -43,6 +43,8 @@ def main() -> None:
 
     bib_text = Path(args.in_bib).read_text()
     bib_db = loads(bib_text)
+    # Count before the entry list is replaced below: output_db is the same object as bib_db.
+    n_input = len(bib_db.entries)
 
     deduped: Dict[str, Dict[str, str]] = {}
     collisions = 0
@@ -72,7 +74,7 @@ def main() -> None:
     Path(args.out_bib).write_text(writer.write(output_db))
 
     log = [
-        f"input_records: {len(bib_db.entries)}",
+        f"input_records: {n_input}",
         f"deduped_records: {len(output_db.entries)}",
         f"collisions: {collisions}",
     ]

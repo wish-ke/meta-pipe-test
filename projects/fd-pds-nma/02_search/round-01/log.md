@@ -11,7 +11,7 @@
 - Limits: inception to 2026/12/19 (pdat); no language limit.
 - Within-PubMed dedupe: 1,921 → 1,916 records (`dedupe.bib`). The 5 removed records are older versions
   of three Cochrane reviews sharing one DOI (CD001961, CD002096, CD001960); not eligible trials.
-  Note: `dedupe.log` reports `input_records: 1916`, but the true input is 1,921 (`dedupe_bib.py` counts
-  after replacing the entry list).
+  `dedupe.log` regenerated 2026-12-19 after fixing the `input_records` count in `dedupe_bib.py`
+  (it previously logged 1916); `dedupe.bib` is byte-identical.
 - Project quality mode: draft (PROSPERO registration deferred).
 - Next: add Scopus, Embase and CENTRAL to this round, then cross-database dedupe with `multi_db_dedupe.py`.

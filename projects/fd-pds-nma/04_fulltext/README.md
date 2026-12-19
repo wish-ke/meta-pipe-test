@@ -29,5 +29,5 @@ PMC PDF hosts, Unpaywall and publisher sites are not on the network allowlist, a
 | Not in PMC | 265 |
 
 PDFs and XML are not committed (publisher/author copyright); regenerate with
-`uv run --with fpdf2 python -I projects/fd-pds-nma/04_fulltext/scripts/pmc_xml_to_pdf.py projects/fd-pds-nma`
+`uv run --with fpdf2 python -I ../../projects/fd-pds-nma/04_fulltext/scripts/pmc_xml_to_pdf.py ../../projects/fd-pds-nma`
 from `tooling/python` (needs `PUBMED_API_KEY` in `.env`).

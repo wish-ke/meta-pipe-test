@@ -1,0 +1,68 @@
+# fd-pds-nma — PICO (draft 2026-12-19; items marked TBD need user input or a source)
+population:
+  description: "Adults with functional dyspepsia, postprandial distress syndrome (PDS) subtype: PDS-only trials, or PDS subgroup reported separately in mixed-subtype RCTs"
+  age_range: ">=18 years"
+  condition: "Functional dyspepsia, PDS (Rome III/IV; Rome II dysmotility-like as sensitivity)"
+intervention:
+  description: "Prokinetics (acotiamide, itopride, mosapride, domperidone, metoclopramide, cinitapride, prucalopride, levosulpiride); fundic relaxants (buspirone, tandospirone); neuromodulators (TCAs amitriptyline/imipramine/nortriptyline, mirtazapine, SSRIs/SNRIs, flupentixol-melitracen, pregabalin); STW 5 as optional node"
+comparison:
+  description: "Placebo (reference) or any other eligible active drug"
+outcomes:
+  primary:
+    - name: "Global symptom response (responder)"
+      type: "dichotomous"
+      unit: "proportion of patients responding, as defined by trial (adequate relief / OTE / >=50% score reduction)"
+  secondary:
+    - {name: "Postprandial fullness improvement", type: "dichotomous or continuous"}
+    - {name: "Early satiation improvement", type: "dichotomous or continuous"}
+    - {name: "Quality of life (e.g. NDI)", type: "continuous"}
+    - {name: "Any adverse event", type: "dichotomous"}
+    - {name: "Withdrawal due to adverse events", type: "dichotomous"}
+setting:
+  timeframe: "TBD (database inception to search date proposed)"
+  geography: "Any"
+study_types:
+  include: ["Parallel-group RCTs", "Crossover RCTs (first-period data if available)"]
+  exclude: ["Non-randomised studies", "Children", "Organic dyspepsia / GERD-predominant populations", "Mixed FD trials without separable PDS data", "Gastroparesis"]
+analysis_type:
+  preliminary: "nma_candidate"
+  confirmed: ""
+  confirmation_stage: ""
+  rationale: ">=3 active drug classes plus placebo; placebo-anchored star network expected"
+  single_arm_proportion: "0% (RCTs only)"
+  transitivity_plausible: "uncertain"
+  network_connected: "unknown"
+registration:
+  status: "pending"
+  registry: "PROSPERO"
+  id: ""
+  date: ""
+estimand:
+  target_population: "Adults with Rome-defined PDS in trial populations"
+  summary_measure: "RR of response (marginal)"
+  intercurrent_events: "treatment policy (ITT); withdrawals counted as non-responders"
+  scale_of_interpretation: "relative effect; absolute responders per 1,000 using pooled placebo response"
+  mid:
+    value: "TBD"
+    source: "TBD"
+  pre_specified_effect_modifiers: ["Rome version", "PDS-only vs PDS subgroup of mixed trial", "H. pylori status", "treatment duration", "region (Asia vs West)", "refractory population"]
+analysis_plan:
+  reference: "placebo"
+  outcomes:
+    - {name: "Global symptom response", measure: "RR", mid: "TBD", mid_source: "TBD"}
+    - {name: "Any adverse event", measure: "RR", mid: "TBD", mid_source: "TBD"}
+  timepoints:
+    applicable: true
+    windows: ["short:2-6:4", "mid:6-13:8"]
+    rule: closest
+    sensitivity_rules: [latest]
+    reason: "FD trials report end-of-treatment at 2-12 weeks; primary = end of treatment closest to 4 weeks"
+  harms_outcomes: ["any adverse event", "withdrawal due to adverse events"]
+  restrictions: ["pds_subgroup_only"]
+  software: "R: netmeta / gemtc (nmakit)"
+certainty:
+  framework: "CINeMA (NMA)"
+  nma_conclusions: "minimally contextualised"
+  rob_tool: "RoB 2"
+  rob_me: true
+# Node definition (lump vs split): drug-level nodes primary; class-level nodes as sensitivity.

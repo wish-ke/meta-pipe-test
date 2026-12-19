@@ -1,0 +1,56 @@
+# Decision log — fd-pds-nma
+
+## 2026-12-19 · Stage 00 competitor scan
+
+- Registries: PROSPERO, INPLASY, OSF positive controls OK; PubMed SR/MA since 2023-12-19.
+- Scan file: `competitor-scan/candidates.yaml`; report: `competitor-scan/report.md`.
+- Search narrowed: condition = "functional dyspepsia" OR "postprandial distress syndrome"
+  (dropping "dyspepsia"/"PDS" avoided a truncated 556-hit PROSPERO query); `--max-records 2000`.
+- 34 flagged records adjudicated `different` (notes in candidates.yaml). Decisive one:
+  - **CRD42025646074** (2025, Ongoing) "Comparative efficacy and safety of pharmacological treatments
+    for FD: SR and MA of RCTs". API returns title only. Field searches: PDS and EPS appear only in the
+    full-text field (likely Rome definition), not in participants; interventions include PPI/H2RA;
+    no hits for network, Bayesian, SUCRA, ranking, indirect, subgroup. Judged an all-subtype pairwise MA.
+    User decided (2026-12-19) to proceed with a PDS-restricted NMA. **To do: read the full PROSPERO
+    record in a browser and confirm.**
+- Previous drug NMA to update: Ford et al., Aliment Pharmacol Ther 2021 (PMID 32936964,
+  CRD42020182093), all FD, search to July 2020. Check its full text for a PDS subgroup analysis.
+- Scan decision: `PENDING_REVIEW`, only the manual gates remain.
+
+## Preliminary evidence for the manual gates (PubMed, title/abstract level)
+
+- **Prokinetics, PDS-only RCTs**: acotiamide vs placebo (Gut 2012, PMID 22157329), itopride vs placebo
+  (2022, PMID 35357058), domperidone vs placebo (2023, PMID 37902019), cinitapride vs domperidone
+  (2014, PMID 24440931), mosapride (elderly PDS, 2020, PMID 32074684). Placebo-anchored, connected.
+- **Neuromodulators**: no PDS-only RCT found. FDTT amitriptyline/escitalopram vs placebo
+  (Gastroenterology 2015, PMID 25921377) has a post-hoc Rome III PDS/EPS analysis (AJG 2018,
+  PMID 29257140). Mirtazapine trials are FD with weight loss. Node depends on PDS subgroup data.
+- **Fundic relaxants**: buspirone (CGH 2012, PMID 22813445) and tandospirone (APT 2005,
+  PMID 15943845) are all-FD trials; PDS-only data not seen in abstracts.
+- Risk: the network may be prokinetic-dominated unless PDS subgroup data from mixed trials are
+  admitted (already allowed in TOPIC.txt). Transitivity then hinges on Rome version, PDS-only vs
+  PDS-predominant, H. pylori status and treatment duration.
+
+## 2026-12-19 · Scope decision (user)
+
+- **Include PDS subgroup data from mixed-subtype RCTs** when the PDS subgroup is reported separately
+  (Rome II dysmotility-like / Rome III / Rome IV PDS), so neuromodulator and fundic-relaxant nodes
+  can enter the network. Sensitivity analysis planned: PDS-only trials vs trials contributing a
+  PDS subgroup.
+- Transitivity risks to examine at the post-screening confirmation gate (`/ma-screening-quality`
+  step 8): Rome version, PDS-only vs PDS-predominant / overlap, H. pylori status, treatment duration,
+  region (Asia vs West), refractory vs unselected patients.
+
+## 2026-12-19 · Manual gates and scan result
+
+- User approved all three manual gates (connected_rct_network, transitivity, substantive_novelty = true).
+  Transitivity stays provisional until the post-screening confirmation gate.
+- Competitor scan re-run: **GO**.
+- Stage 01 drafts: `pico.yaml`, `analysis-type-decision.md` (Stage 1). MID values TBD (need a source).
+
+## 2026-12-19 · Search scope (user)
+
+- Databases: PubMed, Scopus (mandatory) + Embase + Cochrane CENTRAL (user). CENTRAL is a manual
+  export by a person; Embase needs an Elsevier key with Embase entitlement.
+- Assumed (proposed, not objected to): inception to search date, no language restriction.
+- Wrote `search-plan.md`, `eligibility.md`, `outcomes.md`.

@@ -1,0 +1,16 @@
+Prokinetics, fundic relaxants, and neuromodulators for the postprandial distress syndrome (PDS)
+subtype of functional dyspepsia: a network meta-analysis.
+
+P: adults with functional dyspepsia meeting Rome III/IV PDS criteria (PDS-only or PDS-predominant
+   subgroups reported separately in mixed-subtype trials; INCLUDED per 2026-12-19 decision).
+I/C (network nodes, provisional):
+   - Prokinetics: acotiamide, itopride, mosapride, domperidone, metoclopramide, cinitapride, prucalopride
+   - Fundic relaxants: buspirone, tandospirone, (acotiamide also has fundic-accommodation action)
+   - Neuromodulators: tricyclics (amitriptyline, imipramine, nortriptyline), mirtazapine, SSRIs/SNRIs,
+     flupentixol-melitracen, pregabalin
+   - Herbal multi-target (STW 5 / Iberogast) as optional node
+   - Placebo as common comparator
+O: primary - global symptom improvement / responder rate (dichotomous);
+   secondary - postprandial fullness and early satiation, quality of life, adverse events, withdrawals.
+S: randomised controlled trials.
+Analysis: nma_candidate (>=3 active treatment classes).

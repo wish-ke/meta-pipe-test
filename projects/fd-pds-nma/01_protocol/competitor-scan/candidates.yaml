@@ -1,0 +1,59 @@
+scan:
+  registry_years: 3
+  review_years: 3
+  positive_control: CRD420251083802
+
+candidates:
+  - id: fd-pds-nma
+    title: "Prokinetics, fundic relaxants, and neuromodulators for postprandial distress syndrome subtype of functional dyspepsia: a network meta-analysis"
+    review_question: "In adults with PDS-type functional dyspepsia, how do prokinetics, fundic relaxants and neuromodulators compare with each other and placebo for global symptom response?"
+    analysis: nma
+    pico:
+      condition: ["functional dyspepsia", "postprandial distress syndrome"]
+      population: ["adults with Rome III/IV postprandial distress syndrome"]
+      intervention: ["prokinetic", "prokinetics", "acotiamide", "itopride", "mosapride", "domperidone",
+                     "metoclopramide", "cinitapride", "prucalopride", "buspirone", "tandospirone",
+                     "fundic relaxant", "neuromodulator", "neuromodulators", "antidepressant", "antidepressants",
+                     "amitriptyline", "imipramine", "nortriptyline", "mirtazapine", "tricyclic",
+                     "pharmacological", "drugs", "therapies", "treatments", "STW 5", "Iberogast"]
+      comparator: ["placebo"]
+      outcomes: ["global symptom improvement", "responder rate", "postprandial fullness", "early satiation"]
+      exclude_terms: ["children", "pediatric", "paediatric", "irritable bowel syndrome", "gastroparesis"]
+    previous_nma: {pmid: "32936964", search_cutoff: "2020-07"}
+    key_trials: []
+    assessments: {connected_rct_network: true, transitivity: true, substantive_novelty: true}
+    adjudications:
+      CRD42016039102: {verdict: different, note: "antidepressants only, all FD, 2016"}
+      "PMID:42843625": {verdict: different, note: "narrative SR by subtype (Gastroenterol Hepatol 2026), no quantitative synthesis"}
+      "PMID:42730217": {verdict: different, note: "mirtazapine only pairwise MA"}
+      "PMID:40619318": {verdict: different, note: "exercise therapies"}
+      "PMID:39180628": {verdict: different, note: "antidepressants only, all FD, pairwise MA with TSA"}
+      "PMID:38246134": {verdict: different, note: "STW 5-II single product IPD MA"}
+      CRD42025646074: {verdict: different, note: "all FD subtypes, includes PPI/H2RA; field searches find no network/Bayesian/SUCRA/ranking/indirect/subgroup terms -> pairwise MA, not PDS-specific (title-level API; full record not read)"}
+      CRD420261591752: {verdict: different, note: "non-pharmacological interventions"}
+      CRD420261548109: {verdict: different, note: "children; TCM external therapies"}
+      CRD420261553905: {verdict: different, note: "predictors/moderators of brain-gut therapies, not comparative efficacy"}
+      CRD420261540789: {verdict: different, note: "acupuncture plus prokinetics"}
+      CRD420261535461: {verdict: different, note: "acupuncture-family therapies"}
+      CRD420261518191: {verdict: different, note: "single drug (nortriptyline) pairwise MA"}
+      CRD420261498530: {verdict: different, note: "single drug (acotiamide), narrative SR, completed"}
+      CRD420261461859: {verdict: different, note: "neuromodulators only, Asian populations, pairwise"}
+      CRD420261432468: {verdict: different, note: "non-pharmacological interventions"}
+      CRD420261385410: {verdict: different, note: "single drug (mirtazapine) pairwise MA"}
+      CRD420261293776: {verdict: different, note: "acupuncture-related therapies"}
+      CRD420251239277: {verdict: different, note: "psychological therapies across DGBI"}
+      CRD420251237233: {verdict: different, note: "single drug (mirtazapine) pairwise MA"}
+      CRD42021265986: {verdict: different, note: "umbrella review"}
+      CRD42021228304: {verdict: different, note: "single drug (acotiamide), 2021"}
+      CRD42021225895: {verdict: different, note: "herbal treatments"}
+      CRD42020202160: {verdict: different, note: "antidepressants only, all FD; published"}
+      CRD42020189078: {verdict: different, note: "TCAs only, all FD"}
+      CRD42020181433: {verdict: different, note: "complementary/alternative therapies"}
+      CRD42020182093: {verdict: different, note: "Ford et al. drug NMA, all FD subtypes, search to July 2020 (published APT 2021, PMID 32936964); previous NMA to update"}
+      CRD42020155144: {verdict: different, note: "acupuncture"}
+      CRD42019141195: {verdict: different, note: "psychotropic drugs only, all FD; published 2021 (PMID 34011118), search to 2019"}
+      CRD42019129087: {verdict: different, note: "non-pharmacological umbrella review"}
+      CRD42018104505: {verdict: different, note: "single drug (amitriptyline)"}
+      INPLASY202160084: {verdict: different, note: "herbal decoction vs prokinetics"}
+      INPLASY202190084: {verdict: different, note: "herbal decoction vs domperidone"}
+      OSF:byn7e: {verdict: different, note: "antidepressants only, all FD (published PMID 39180628)"}

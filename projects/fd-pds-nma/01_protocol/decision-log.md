@@ -54,3 +54,10 @@
   export by a person; Embase needs an Elsevier key with Embase entitlement.
 - Assumed (proposed, not objected to): inception to search date, no language restriction.
 - Wrote `search-plan.md`, `eligibility.md`, `outcomes.md`.
+
+## 2026-12-19 · Quality mode (user)
+
+- Switched `quality_mode` strict → **draft** (`.ma_meta.json`, `DRAFT_MODE.md`). PROSPERO registration
+  deferred; `pico.yaml` registration.status = not_registered. Outputs are watermarked
+  "DRAFT — NOT FOR SUBMISSION". Return to strict and register before any journal submission.
+- The PROSPERO draft (`prospero_registration.md`) is kept unchanged for later use.

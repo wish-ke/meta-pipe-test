@@ -33,7 +33,7 @@ analysis_type:
   transitivity_plausible: "uncertain"
   network_connected: "unknown"
 registration:
-  status: "pending"
+  status: "not_registered"
   registry: "PROSPERO"
   id: ""
   date: ""

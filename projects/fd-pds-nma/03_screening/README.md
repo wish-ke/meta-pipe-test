@@ -25,3 +25,26 @@ uv run --project tooling/python ma-search-bibliography/scripts/enrich_abstracts.
 ```
 
 Re-run after Scopus, Embase and CENTRAL are added and the cross-database dedupe is done.
+
+## Title/abstract screening, round-01 (2026-12-19)
+
+- Input: `screening-database.csv`, 1,916 PubMed records (quality mode: draft).
+- Two independent AI reviewers (`ai_screen.py`, backend `claude`, model haiku, batch 10), 8 shards each,
+  merged with `merge_screening_shards.py` (1,916/1,916 per reviewer).
+- Agreement (`round-01/agreement.md`): 95.9%, **Cohen's kappa 0.859** (3 categories).
+- 78 disagreements adjudicated by a third reviewer (the coordinating agent); reasons in `Final_Reason`.
+
+| Final decision | Records |
+|---|---|
+| include | 14 |
+| maybe (to full text) | 281 |
+| exclude | 1,621 |
+
+Records advanced to full text: **295** (include + maybe).
+
+Open protocol question: **cisapride** is not in the protocol drug list, but 24 cisapride trials are
+advanced (22 by both reviewers, 2 at adjudication). Decide at full-text stage whether cisapride is a
+network node; otherwise exclude them with reason `I: cisapride not eligible`.
+
+A previous run of this screening was stopped at 60-75% and wrote no output; the test shard from
+before it is kept in `round-01/_test/` (not part of the decisions).

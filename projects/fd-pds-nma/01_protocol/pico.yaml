@@ -4,7 +4,7 @@ population:
   age_range: ">=18 years"
   condition: "Functional dyspepsia, PDS (Rome III/IV; Rome II dysmotility-like as sensitivity)"
 intervention:
-  description: "Prokinetics (acotiamide, itopride, mosapride, domperidone, metoclopramide, cinitapride, prucalopride, levosulpiride); fundic relaxants (buspirone, tandospirone); neuromodulators (TCAs amitriptyline/imipramine/nortriptyline, mirtazapine, SSRIs/SNRIs, flupentixol-melitracen, pregabalin); STW 5 as optional node"
+  description: "Prokinetics (acotiamide, itopride, mosapride, domperidone, metoclopramide, cinitapride, prucalopride, levosulpiride, cisapride); fundic relaxants (buspirone, tandospirone); neuromodulators (TCAs amitriptyline/imipramine/nortriptyline, mirtazapine, SSRIs/SNRIs, flupentixol-melitracen, pregabalin); STW 5 as optional node"
 comparison:
   description: "Placebo (reference) or any other eligible active drug"
 outcomes:

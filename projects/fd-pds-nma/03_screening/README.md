@@ -48,3 +48,20 @@ network node; otherwise exclude them with reason `I: cisapride not eligible`.
 
 A previous run of this screening was stopped at 60-75% and wrote no output; the test shard from
 before it is kept in `round-01/_test/` (not part of the decisions).
+
+## Round-02 (2026-12-19): cisapride added
+
+- User decision: include cisapride as a network node. Round-02 PubMed search adds 46 records.
+- The 46 new records: dual AI screening (same set-up), kappa 0.606 (`round-02/agreement-new-records.md`,
+  `round-02/decisions-new-records.csv`); 9 conflicts adjudicated (1 advanced: Degryse 1993).
+- `round-02/decisions.csv` covers all 1,962 round-02 records: 1,916 carried from round-01 + 46 new.
+  Overall kappa 0.852.
+- `screening-database.csv` = round-01 + round-02 databases (1,962). Per-round copies kept in each round folder.
+
+| Final decision (round-02, cumulative) | Records |
+|---|---|
+| include | 14 |
+| maybe (to full text) | 303 |
+| exclude | 1,645 |
+
+**To full text: 317 records.** `enriched-round-02.csv` (46 records) is not committed, like `enriched.csv`.

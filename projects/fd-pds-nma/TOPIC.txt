@@ -4,7 +4,7 @@ subtype of functional dyspepsia: a network meta-analysis.
 P: adults with functional dyspepsia meeting Rome III/IV PDS criteria (PDS-only or PDS-predominant
    subgroups reported separately in mixed-subtype trials; INCLUDED per 2026-12-19 decision).
 I/C (network nodes, provisional):
-   - Prokinetics: acotiamide, itopride, mosapride, domperidone, metoclopramide, cinitapride, prucalopride
+   - Prokinetics: acotiamide, itopride, mosapride, domperidone, metoclopramide, cinitapride, prucalopride, levosulpiride, cisapride (added 2026-12-19)
    - Fundic relaxants: buspirone, tandospirone, (acotiamide also has fundic-accommodation action)
    - Neuromodulators: tricyclics (amitriptyline, imipramine, nortriptyline), mirtazapine, SSRIs/SNRIs,
      flupentixol-melitracen, pregabalin

@@ -1,0 +1,10 @@
+# Embase.com syntax. Confirm against the Elsevier Embase API syntax once access works.
+#1 'dyspepsia'/exp OR 'functional dyspepsia'/exp OR 'postprandial distress syndrome'/exp
+#2 ('functional dyspepsia' OR 'non-ulcer dyspepsia' OR 'nonulcer dyspepsia' OR 'postprandial distress' OR 'dysmotility-like' OR 'dysmotility like' OR 'early satiation' OR 'early satiety' OR 'postprandial fullness' OR dyspeps*):ti,ab,kw
+#3 #1 OR #2
+#4 'prokinetic agent'/exp OR 'acotiamide'/exp OR 'itopride'/exp OR 'mosapride'/exp OR 'domperidone'/exp OR 'metoclopramide'/exp OR 'cinitapride'/exp OR 'prucalopride'/exp OR 'levosulpiride'/exp OR 'cisapride'/exp OR 'sulpiride'/exp OR 'buspirone'/exp OR 'tandospirone'/exp OR 'antidepressant agent'/exp OR 'tricyclic antidepressant agent'/exp OR 'amitriptyline'/exp OR 'imipramine'/exp OR 'nortriptyline'/exp OR 'desipramine'/exp OR 'mirtazapine'/exp OR 'escitalopram'/exp OR 'citalopram'/exp OR 'sertraline'/exp OR 'paroxetine'/exp OR 'fluoxetine'/exp OR 'duloxetine'/exp OR 'venlafaxine'/exp OR 'flupentixol plus melitracen'/exp OR 'pregabalin'/exp OR 'iberogast'/exp
+#5 (prokinetic* OR acotiamide OR 'z 338' OR itopride OR mosapride OR domperidone OR metoclopramide OR cinitapride OR prucalopride OR levosulpiride OR cisapride OR sulpiride OR buspirone OR tandospirone OR 'fundic relax*' OR 'fundus relax*' OR neuromodulat* OR antidepress* OR tricyclic* OR amitriptyline OR imipramine OR nortriptyline OR desipramine OR mirtazapine OR escitalopram OR citalopram OR sertraline OR paroxetine OR fluoxetine OR duloxetine OR venlafaxine OR flupentixol OR flupenthixol OR melitracen OR deanxit OR pregabalin OR 'stw 5' OR stw5 OR iberogast):ti,ab,kw
+#6 #4 OR #5
+#7 'randomized controlled trial'/exp OR 'controlled clinical trial'/exp OR 'crossover procedure'/exp OR 'double blind procedure'/exp OR 'single blind procedure'/exp OR 'placebo'/exp OR (random* OR placebo* OR crossover* OR 'cross over' OR ((singl* OR doubl*) NEAR/1 blind*)):ti,ab,kw
+#8 #3 AND #6 AND #7
+#9 #8 NOT ([animals]/lim NOT [humans]/lim)

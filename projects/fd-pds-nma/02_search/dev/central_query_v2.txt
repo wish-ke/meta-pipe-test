@@ -1,0 +1,11 @@
+# Cochrane Library (CENTRAL), Advanced Search > Search manager. Run by a person; export Trials as RIS.
+# Import: import_export.py into round-01 (see /ma-search-bibliography "Manually Searched Databases").
+#1 MeSH descriptor: [Dyspepsia] explode all trees
+#2 ("functional dyspepsia" OR "non-ulcer dyspepsia" OR "nonulcer dyspepsia" OR "postprandial distress" OR "dysmotility-like" OR "dysmotility like" OR "early satiation" OR "early satiety" OR "postprandial fullness" OR dyspeps*):ti,ab,kw
+#3 #1 OR #2
+#4 MeSH descriptor: [Antidepressive Agents] explode all trees
+#5 MeSH descriptor: [Gastrointestinal Agents] explode all trees
+#6 (prokinetic* OR acotiamide OR "Z-338" OR itopride OR mosapride OR domperidone OR metoclopramide OR cinitapride OR prucalopride OR levosulpiride OR cisapride OR sulpiride OR buspirone OR tandospirone OR (fundic NEXT relax*) OR neuromodulat* OR antidepress* OR tricyclic* OR amitriptyline OR imipramine OR nortriptyline OR desipramine OR mirtazapine OR escitalopram OR citalopram OR sertraline OR paroxetine OR fluoxetine OR duloxetine OR venlafaxine OR flupentixol OR flupenthixol OR melitracen OR deanxit OR pregabalin OR "STW 5" OR STW5 OR iberogast):ti,ab,kw
+#7 #4 OR #5 OR #6
+#8 #3 AND #7
+# Limit results to "Trials" (CENTRAL); no RCT filter needed.

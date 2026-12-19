@@ -61,3 +61,10 @@
   deferred; `pico.yaml` registration.status = not_registered. Outputs are watermarked
   "DRAFT — NOT FOR SUBMISSION". Return to strict and register before any journal submission.
 - The PROSPERO draft (`prospero_registration.md`) is kept unchanged for later use.
+
+## 2026-12-19 · Cisapride (user)
+
+- **Cisapride included** as a prokinetic node (withdrawn in most markets; sensitivity analysis without it
+  to be pre-specified). Added to `pico.yaml`, `TOPIC.txt`, query v2 for all databases.
+- Round-02 PubMed search (+46 records), screened; Stage 03 check passes; 317 records to full text.
+- PROSPERO draft left unchanged as agreed; update it if registration resumes.

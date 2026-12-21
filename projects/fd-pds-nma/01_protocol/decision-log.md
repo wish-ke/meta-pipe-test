@@ -68,3 +68,24 @@
   to be pre-specified). Added to `pico.yaml`, `TOPIC.txt`, query v2 for all databases.
 - Round-02 PubMed search (+46 records), screened; Stage 03 check passes; 317 records to full text.
 - PROSPERO draft left unchanged as agreed; update it if registration resumes.
+
+## 2026-12-21 · Preview manuscript (user)
+
+- User: skip the 7 AUTHOR_CONTACT trials (Abid 2017, Taghvaei 2021, Jamshidfar 2023, Banihashem 2023,
+  Cao 2025, Lee 2021, Vinson 2024) and produce a **preview draft** manuscript now.
+- The 7 are NOT excluded: `fulltext_decisions.csv` keeps them as AUTHOR_CONTACT (pending). In the preview
+  they are reported as "awaiting PDS data; authors not yet contacted". Contact them before any final version.
+- The preview uses only the 33 full texts read so far; 284 records still lack full text, and Scopus,
+  Embase and CENTRAL are not yet searched. It is a pipeline dry run, not a finding.
+- Evidence sets (fixed before looking at effect estimates, from population definitions only):
+  - Primary network: Rome III/IV PDS populations or PDS subgroups with arm counts
+    (Matsueda 2012, Sinha 2021, Tae 2024 PDS subgroup).
+  - Sensitivity network: + Talley 2015 "dysmotility-like" (Rome II) subgroup as a PDS proxy (Lacy 2018
+    Rome III PDS re-analysis not yet obtained) and Song 1998 (whole trial, FD with delayed gastric
+    emptying; not PDS-defined).
+  - Mosapride immediate release 5 mg tid and controlled release 15 mg qd lumped into one node
+    (same agent and daily dose); split is not possible as each form appears in one trial only.
+- Software deviation: CRAN is not reachable from this environment, so gemtc/netmeta could not be
+  installed. Bayesian NMA fitted directly in JAGS (rjags 4-15; NICE DSU TSD2 binomial-logit model) and
+  frequentist contrast-based NMA with metafor::rma.mv (4.4-0). Re-run with gemtc/netmeta for the final version.
+- Single extractor and single RoB 2 assessor (draft mode); second extractor required before final version.

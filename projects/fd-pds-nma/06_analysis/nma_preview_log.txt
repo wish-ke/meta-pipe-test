@@ -1,0 +1,13 @@
+Preview NMA run 2026-12-21 06:22:05 
+R R version 4.3.3 (2024-02-29) | rjags 4.15 | JAGS 4.3.2 | metafor 4.4.0 
+Chains 3 burn-in 20000 iterations 50000 thin 5
+Pooled placebo response (primary set): 0.348 
+
+primary_fe max Rhat: 1 min ESS: 8707 
+primary_re_hn05 max Rhat: 1.001 min ESS: 6520 
+sens_talley_fe max Rhat: 1 min ESS: 9290 
+sens_sinha_itt max Rhat: 1 min ESS: 12589 
+
+Excluding Sinha 2021 disconnects mosapride and nortriptyline from placebo: that sensitivity analysis is not possible.
+
+Closed loops in primary network: none -> inconsistency not assessable (no node-split, no design-by-treatment test).

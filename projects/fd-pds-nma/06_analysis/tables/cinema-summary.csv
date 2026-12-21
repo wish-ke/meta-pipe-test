@@ -1,0 +1,6 @@
+comparison,evidence,within_study_bias,reporting_bias,indirectness,imprecision,heterogeneity,incoherence,confidence,note
+acotiamide vs placebo,direct (Matsueda 2012),some concerns,major concerns,some concerns,no concerns,not assessable,not assessable,low,"one Japanese trial, 4 weeks; 284 of 317 eligible-candidate reports unread"
+mosapride vs placebo,indirect only (via acotiamide),major concerns,major concerns,some concerns,major concerns,not assessable,not assessable,very low,"rests on Sinha 2021 (high RoB; estimate moves from OR 0.90 to 1.39 with stated ITT denominators)"
+nortriptyline vs placebo,indirect only (two steps),major concerns,major concerns,some concerns,major concerns,not assessable,not assessable,very low,"PDS subgroup of 50 patients; two indirect steps"
+acotiamide vs mosapride,direct (Sinha 2021),major concerns,major concerns,some concerns,major concerns,not assessable,not assessable,very low,
+mosapride vs nortriptyline,direct (Tae 2024 PDS subgroup),some concerns,major concerns,some concerns,major concerns,not assessable,not assessable,very low,
